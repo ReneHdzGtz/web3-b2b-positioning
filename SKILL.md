@@ -1,4 +1,5 @@
 ---
+version: 1.0.0
 name: web3-b2b-positioning
 description: >
   Expert system for positioning Web3, blockchain, and crypto-native products and services
